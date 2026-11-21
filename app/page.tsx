@@ -189,6 +189,12 @@ Training: Berklee, Berg Studios.`
           </video> */}
         </Glitch>
 
+        <Glitch delay={6.3} className={styles["video-wrapper"]} breathe={false}>
+          <h1>Short Film: Wild Couple</h1>
+          <p>Dir. Kiko Macan · with Lauren Anne Curtis (2026)</p>
+          <YouTubeEmbed videoId="vfBuHkWM7eQ" title="Wild Couple | Short Film, Johnny Blake" />
+        </Glitch>
+
         <Glitch delay={6.6}>
           <a
             href="/Johnny-Blake-Actor-Resume-2026.pdf"
