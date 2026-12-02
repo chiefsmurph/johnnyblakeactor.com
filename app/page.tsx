@@ -6,6 +6,7 @@ import { Glitch } from "@/components/Glitch";
 import styles from "./App.module.css";
 import SocialIcons from "./components/SocialIcons";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
+import ytStyles from "@/components/YouTubeEmbed.module.css";
 
 export default function HomePage() {
   const shouldAnimate = true;
@@ -179,7 +180,7 @@ Training: Berklee, Berg Studios.`
 
         <Glitch delay={6} className={styles["video-wrapper"]} breathe={false}>
           <h1>Acting Reel</h1>
-          <YouTubeEmbed videoId="8tD1hTE2_5w" />
+          <YouTubeEmbed videoId="-RLpNa2LIcE" title="Johnny Blake Reel 2026" />
           {/* <video controls width="100%">
             <source
               src="/videos/johnny_keeys_reel_feb_2026_web.mp4"
@@ -193,6 +194,20 @@ Training: Berklee, Berg Studios.`
           <h1>Short Film: Wild Couple</h1>
           <p>Dir. Kiko Macan · with Lauren Anne Curtis (2026)</p>
           <YouTubeEmbed videoId="vfBuHkWM7eQ" title="Wild Couple | Short Film, Johnny Blake" />
+        </Glitch>
+
+        <Glitch delay={6.45} className={styles["video-wrapper"]} breathe={false}>
+          <h1>Short Film: The Magic Box</h1>
+          <p>Dir. Manas Nurlan · with Gerren Hall (2026)</p>
+          <div className={ytStyles.videoWrapper}>
+            <iframe
+              src="https://player.vimeo.com/video/1178695108?dnt=1"
+              title="The Magic Box (Short Film, 2026), Johnny Blake"
+              loading="lazy"
+              allow="autoplay; fullscreen; picture-in-picture; clipboard-write"
+              allowFullScreen
+            />
+          </div>
         </Glitch>
 
         <Glitch delay={6.6}>
