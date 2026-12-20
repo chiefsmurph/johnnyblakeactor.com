@@ -58,10 +58,11 @@ export default function HomePage() {
 
         <Glitch delay={0.4} className="glitch" style={{}}>
           <Image
-            src={"/images/johnny-blake-headshot-brick-2026.jpg"}
+            src={"/images/johnny-blake-headshot-smile-2026.jpg"}
             alt="Official headshot for Johnny Blake, Los Angeles film actor."
-            width={800}
-            height={1000}
+            width={1000}
+            height={1400}
+            priority
           />
         </Glitch>
         <Glitch
