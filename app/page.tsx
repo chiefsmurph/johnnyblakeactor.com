@@ -145,6 +145,16 @@ Training: Berklee, Berg Studios.`
             height={333}
           />
         </Glitch> */}
+        <Glitch delay={5.0}>
+          <a
+            href="/Johnny-Blake-Actor-Resume-2026.pdf"
+            download="/Johnny-Blake-Actor-Resume-2026.pdf"
+            className="resume-button"
+          >
+            Download Acting Resume (PDF)
+          </a>
+        </Glitch>
+
         <Glitch delay={5.2} breathe={false} style={{ width: "100%" }}>
           <div
             style={{
@@ -209,16 +219,6 @@ Training: Berklee, Berg Studios.`
               allowFullScreen
             />
           </div>
-        </Glitch>
-
-        <Glitch delay={6.6}>
-          <a
-            href="/Johnny-Blake-Actor-Resume-2026.pdf"
-            download="/Johnny-Blake-Actor-Resume-2026.pdf"
-            className="resume-button"
-          >
-            Download Acting Resume (PDF)
-          </a>
         </Glitch>
 
         {/* <Guestbook isAdmin={isAdmin} /> */}
