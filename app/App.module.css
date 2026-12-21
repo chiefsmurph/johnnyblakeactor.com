@@ -65,3 +65,35 @@ button.signGuestbook {
   65% { opacity: 0; }
   100% { opacity: 0; }
 }
+
+/* Spotlight reveal on the hero headshot: starts ~35% lit (never black), a radial light opens
+   to full in 0.8s, once per page load. Reduced motion: no animation, photo shown as-is. */
+.spotlight {
+  position: relative;
+}
+.spotlight img {
+  animation: spotlightPhoto 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+.spotlight::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 70% 60% at 50% 35%, transparent 0%, rgba(0, 0, 0, 0.75) 100%);
+  animation: spotlightVignette 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+@keyframes spotlightPhoto {
+  from { filter: brightness(0.45); }
+  to { filter: brightness(1); }
+}
+@keyframes spotlightVignette {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spotlight img,
+  .spotlight::after {
+    animation: none;
+  }
+  .spotlight::after { display: none; }
+}

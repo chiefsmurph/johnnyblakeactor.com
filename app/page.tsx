@@ -56,7 +56,9 @@ export default function HomePage() {
           </div>
         </Glitch> */}
 
-        <Glitch delay={0.4} className="glitch" style={{}}>
+        {/* Spotlight reveal (draft 12/20): visible from the first paint (no Glitch delay), a stage light
+            sweeps the photo up from dim to full in ~0.8s, once per load. See App.module.css. */}
+        <div className={`glitch ${styles.spotlight}`}>
           <Image
             src={"/images/johnny-blake-headshot-smile-2026.jpg"}
             alt="Official headshot for Johnny Blake, Los Angeles film actor."
@@ -64,7 +66,7 @@ export default function HomePage() {
             height={1400}
             priority
           />
-        </Glitch>
+        </div>
         <Glitch
           delay={0.4}
           className="glitch"
