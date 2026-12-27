@@ -97,3 +97,60 @@ button.signGuestbook {
   }
   .spotlight::after { display: none; }
 }
+
+/* Recent Work section (12/26). Links gold #c9a84c on black = 9.5:1 contrast. */
+.recent {
+  margin-top: 3rem;
+  width: 100%;
+}
+.recent h1 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+.recentItem {
+  margin: 0 0 2.5rem;
+}
+.recentItem h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+.recentItem p {
+  font-family: "Crimson Text", serif;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0.4rem 0;
+}
+.recentItem a {
+  color: #c9a84c;
+  text-underline-offset: 3px;
+}
+.recentGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 1rem;
+}
+.recentGrid img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.recentLead {
+  grid-column: 1 / -1;
+}
+.recentLink {
+  display: block;
+  margin: 0.6rem 0;
+  padding: 10px 0;
+}
+@media (max-width: 480px) {
+  .recentGrid {
+    grid-template-columns: 1fr;
+  }
+}
+.recentPortrait {
+  grid-column: 1 / -1;
+  max-width: 480px;
+  justify-self: center;
+}

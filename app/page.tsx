@@ -223,6 +223,49 @@ Training: Berklee, Berg Studios.`
           </div>
         </Glitch>
 
+        <Glitch delay={6.6} className={styles.recent} breathe={false}>
+          <h1>Recent Work</h1>
+
+          <article className={styles.recentItem}>
+            <h2>Palm Springs Editorial for OBJECT (Model)</h2>
+            <p>
+              Photographer: Michael Palombo (
+              <a href="https://www.instagram.com/kuratekphoto/" target="_blank" rel="noopener noreferrer">@kuratekphoto</a>
+              ) · with Miranda Jade (
+              <a href="https://www.instagram.com/themirandajade/" target="_blank" rel="noopener noreferrer">@themirandajade</a>
+              )
+            </p>
+            <div className={styles.recentGrid}>
+              {[
+                { n: "sofa", w: 1080, h: 1350, cls: styles.recentPortrait, alt: "Johnny Blake seated on a sofa with a book, Palm Springs editorial for OBJECT, photographed by Michael Palombo." },
+                { n: "mirror", w: 1400, h: 933, cls: styles.recentLead, alt: "Johnny Blake in a Palm Springs editorial for OBJECT, a reflective moment in a mirror." },
+                { n: "brutalist", w: 1400, h: 910, alt: "Johnny Blake in sunglasses with Miranda Jade, monochrome editorial portrait in brutalist light, Palm Springs." },
+                { n: "wicker", w: 1400, h: 887, alt: "Johnny Blake in sunglasses on a sunlit wicker chaise with Miranda Jade, Palm Springs editorial for OBJECT." },
+              ].map(({ n, w, h, cls, alt }) => (
+                <Image
+                  key={n}
+                  className={cls}
+                  src={`/images/recent/object-${n}-${w}.webp`}
+                  alt={alt}
+                  width={w}
+                  height={h}
+                  sizes="(max-width: 800px) 100vw, 380px"
+                  loading="lazy"
+                />
+              ))}
+            </div>
+          </article>
+
+          <article className={styles.recentItem}>
+            <h2>Govino: &ldquo;Winter Holiday Glam&rdquo;</h2>
+            <p>Holiday campaign, featured talent (burgundy tux jacket). Posted by Govino:</p>
+            <p>
+              <a className={styles.recentLink} href="https://www.instagram.com/govino/p/DhVsy6oDstX/" target="_blank" rel="noopener noreferrer">View the carousel on Instagram</a>
+              <a className={styles.recentLink} href="https://www.instagram.com/govino/reel/Dg-phHex_-g/" target="_blank" rel="noopener noreferrer">Watch the reel on Instagram</a>
+            </p>
+          </article>
+        </Glitch>
+
         {/* <Guestbook isAdmin={isAdmin} /> */}
       </main>
     </>
