@@ -3,7 +3,7 @@
 Usage: python3 scripts/make-favicon.py [image] [cx cy side]   (crop center + square side, source px; face incl. hair)"""
 import sys, base64, io
 from PIL import Image, ImageOps
-src = sys.argv[1] if len(sys.argv) > 1 else "public/images/johnny-blake-headshot-smile-2026.jpg"
+src = sys.argv[1] if len(sys.argv) > 1 else "public/images/johnny-blake-headshot-plaid-2026.jpg"
 cx, cy, side = (map(int, sys.argv[2:5]) if len(sys.argv) >= 5 else (490, 560, 784))
 im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
 h = side // 2

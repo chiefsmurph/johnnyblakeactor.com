@@ -60,8 +60,8 @@ export default function HomePage() {
             sweeps the photo up from dim to full in ~0.8s, once per load. See App.module.css. */}
         <div className={`glitch ${styles.spotlight}`}>
           <Image
-            src={"/images/johnny-blake-headshot-smile-2026.jpg"}
-            alt="Official headshot for Johnny Blake, Los Angeles film actor."
+            src={"/images/johnny-blake-headshot-plaid-2026.jpg"}
+            alt="Johnny Blake, Los Angeles film actor, in a plaid shirt in front of a wooden fence."
             width={1000}
             height={1400}
             priority
@@ -101,7 +101,7 @@ export default function HomePage() {
           A <span onDoubleClick={() => setIsAdmin((cur) => !cur)}>
             new
           </span>{" "}
-          kind of screen presence — subtle, magnetic, unforgettable.
+          kind of screen presence: subtle, magnetic, unforgettable.
         </Glitch> */}
         <Glitch delay={0.8}>
           <SocialIcons />
