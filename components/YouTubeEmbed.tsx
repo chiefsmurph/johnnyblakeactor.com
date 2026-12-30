@@ -8,8 +8,9 @@ export default function YouTubeEmbed({ videoId, title = "Johnny Blake Acting Ree
   return (
     <div className={styles.videoWrapper}>
       <iframe
-        src={`https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1`}
+        src={`https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1&enablejsapi=1`}
         title={title}
+        data-video={title}
         loading="lazy"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowFullScreen

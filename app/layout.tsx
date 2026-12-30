@@ -1,4 +1,5 @@
 import { Analytics } from "@/components/Analytics";
+import { ClickTracking } from "@/components/ClickTracking";
 import "./globals.css";
 
 export const metadata = {
@@ -46,6 +47,7 @@ export default function RootLayout({
       <body>
         {children}
         <Analytics />
+        <ClickTracking />
       </body>
     </html>
   );

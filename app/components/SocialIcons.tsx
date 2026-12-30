@@ -63,6 +63,7 @@ export default function SocialIcons() {
             target="_blank"
             rel="noopener noreferrer"
             className="social-link"
+            data-track={item.label}
             style={{
               display: "flex",
               alignItems: "center",

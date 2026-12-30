@@ -216,6 +216,7 @@ Training: Berklee, Berg Studios.`
             <iframe
               src="https://player.vimeo.com/video/1178695108?dnt=1"
               title="The Magic Box (Short Film, 2026), Johnny Blake"
+              data-video="The Magic Box (Short Film, 2026)"
               loading="lazy"
               allow="autoplay; fullscreen; picture-in-picture; clipboard-write"
               allowFullScreen
