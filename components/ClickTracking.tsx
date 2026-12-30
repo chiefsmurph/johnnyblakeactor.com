@@ -99,7 +99,8 @@ export function ClickTracking() {
         if (m.event === "ready") return hello(f);
         answered.add(f);
         if (m.event === "play") once("video-play", nameOf(f));
-        if (m.event === "timeupdate" && m.data) progress(f, Number(m.data.seconds), Number(m.data.duration));
+        // asked for as "timeupdate", but the player sends it as "playProgress" (seen live 12/30)
+        if ((m.event === "playProgress" || m.event === "timeupdate") && m.data) progress(f, Number(m.data.seconds), Number(m.data.duration));
         if (m.event === "ended" || m.event === "finish") once("video-complete", nameOf(f));
       }
     };
